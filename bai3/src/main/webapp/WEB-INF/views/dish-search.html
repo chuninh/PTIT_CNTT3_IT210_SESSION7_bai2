@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Tìm kiếm món ăn</h2>
+
+<form>
+    <select name="category">
+        <option value="">-- Chọn danh mục --</option>
+
+        <option th:each="c : ${categories}"
+                th:value="${c}"
+                th:text="${c}">
+        </option>
+    </select>
+
+    <button type="submit">Tìm</button>
+</form>
+
+</body>
+</html>
